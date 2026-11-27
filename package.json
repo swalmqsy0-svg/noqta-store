@@ -1,0 +1,14 @@
+{
+  "name": "noqta-cloudflare-store",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "db:migrate:remote": "wrangler d1 migrations apply noqta-store-db --remote",
+    "db:seed:remote": "wrangler d1 execute noqta-store-db --remote --file=./seed.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.50.0"
+  }
+}
