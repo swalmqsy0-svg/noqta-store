@@ -1,14 +1,9 @@
 {
-  "name": "noqta-cloudflare-store",
-  "version": "2.0.0",
+  "name": "noqta-store",
   "private": true,
-  "type": "module",
+  "version": "1.0.0",
+  "description": "NOQTA Arabic storefront for Cloudflare Pages and D1",
   "scripts": {
-    "deploy": "wrangler deploy",
-    "db:migrate:remote": "wrangler d1 migrations apply noqta-store-db --remote",
-    "db:seed:remote": "wrangler d1 execute noqta-store-db --remote --file=./seed.sql"
-  },
-  "devDependencies": {
-    "wrangler": "^4.50.0"
+    "check": "node --check public/assets/app.js"
   }
 }
